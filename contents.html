@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Booking Features</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #4caf50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      width: 100%;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .card a {
+      text-decoration: none;
+      background-color: #4caf50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-size: 14px;
+      transition: background-color 0.3s;
+    }
+
+    .card a:hover {
+      background-color: #45a049;
+    }
+
+    footer {
+      background-color: #4caf50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Online Booking Features</h1>
+</header>
+
+<div class="container">
+  <!-- Room Customization Card -->
+  <div class="card">
+    <img src="https://via.placeholder.com/80" alt="Room Customization">
+    <h2>Room Customization</h2>
+    <p>Customize your room to match your preferences, from bed types to room decor.</p>
+    <a href="#">Explore</a>
+  </div>
+
+  <!-- Virtual Tours Card -->
+  <div class="card">
+    <img src="https://via.placeholder.com/80" alt="Virtual Tours">
+    <h2>Virtual Tours</h2>
+    <p>Take a 360° virtual tour of our rooms and amenities from the comfort of your home.</p>
+    <a href="#">Start Tour</a>
+  </div>
+
+  <!-- Special Offers Card -->
+  <div class="card">
+    <img src="https://via.placeholder.com/80" alt="Special Offers">
+    <h2>Special Offers</h2>
+    <p>Discover exclusive deals and promotions for your next booking.</p>
+    <a href="#">View Offers</a>
+  </div>
+
+  <!-- Concierge Services Card -->
+  <div class="card">
+    <img src="https://via.placeholder.com/80" alt="Concierge Services">
+    <h2>Concierge Services</h2>
+    <p>Let us assist you with personalized services to enhance your stay.</p>
+    <a href="#">Learn More</a>
+  </div>
+
+  <!-- Customer Support Card -->
+  <div class="card">
+    <img src="https://via.placeholder.com/80" alt="Customer Support">
+    <h2>Customer Support</h2>
+    <p>Contact our support team for help with bookings, cancellations, and inquiries.</p>
+    <a href="#">Get Support</a>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2024 Online Booking System | All rights reserved.</p>
+</footer>
+
+</body>
+</html>

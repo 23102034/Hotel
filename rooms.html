@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Your Room</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 1em 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 1em;
+    }
+
+    .room-selection {
+      background-color: white;
+      padding: 2em;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    .room-selection h2 {
+      text-align: center;
+      margin-bottom: 1em;
+      font-size: 1.8em;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 1.5em;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5em;
+      font-weight: bold;
+    }
+
+    .form-group select {
+      width: 100%;
+      padding: 0.8em;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    .form-group select:focus {
+      outline: none;
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+
+    .cost-display {
+      font-size: 1.2em;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 1.5em;
+      color: #555;
+    }
+
+    .room-selection button {
+      width: 100%;
+      padding: 0.8em;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .room-selection button:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #333;
+      color: white;
+      padding: 1em 0;
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Select Your Room</h1>
+  </header>
+
+  <main>
+    <div class="room-selection">
+      <h2>Choose Your Room</h2>
+      <form action="#" method="POST" id="roomForm">
+        <div class="form-group">
+          <label for="roomType">Room Type</label>
+          <select id="roomType" name="roomType" required>
+            <option value="" disabled selected>Select a room type</option>
+            <option value="Luxury">Luxury Room - $200/night</option>
+            <option value="Deluxe">Deluxe Room - $150/night</option>
+            <option value="Suite">Suite - $300/night</option>
+            <option value="Standard">Standard Room - $100/night</option>
+          </select>
+        </div>
+
+        <div class="cost-display" id="roomCost">Cost: $0/night</div>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Hotel Management. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // JavaScript for updating the cost dynamically
+    const roomTypeSelect = document.getElementById('roomType');
+    const roomCostDisplay = document.getElementById('roomCost');
+
+    roomTypeSelect.addEventListener('change', () => {
+      let cost = 0;
+      switch (roomTypeSelect.value) {
+        case 'Luxury':
+          cost = 200;
+          break;
+        case 'Deluxe':
+          cost = 150;
+          break;
+        case 'Suite':
+          cost = 300;
+          break;
+        case 'Standard':
+          cost = 100;
+          break;
+      }
+      roomCostDisplay.textContent = `Cost: $${cost}/night`;
+    });
+  </script>
+</body>
+</html>

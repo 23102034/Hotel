@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Rooms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .rooms-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .room-card {
+            background: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .room-image {
+            width: 100%;
+            display: block;
+        }
+
+        .room-details {
+            padding: 20px;
+        }
+
+        .room-title {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .room-description {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .room-price {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .book-now {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        .book-now:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="rooms-container">
+        <!-- Deluxe Room -->
+        <div class="room-card">
+            <img src='https://i.postimg.cc/hG6C71Q5/99.jpg' alt="Deluxe Room" class="room-image">
+            <div class="room-details">
+                <h1 class="room-title">Deluxe Room</h1>
+                <p class="room-description">
+                    Enjoy a luxurious stay in our Deluxe Room featuring a king-size bed, stunning city views, 
+                    modern amenities, and complimentary Wi-Fi. Perfect for business or leisure travelers.
+                </p>
+                <p class="room-price"> Rs.2000per night</p>
+                <a href="payment.html" class="book-now">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Standard Room -->
+        <div class="room-card">
+            <img src='https://i.postimg.cc/pr6y2r6z/33.jpg'alt="Standard Room" class="room-image">
+            <div class="room-details">
+                <h1 class="room-title">Standard Room</h1>
+                <p class="room-description">
+                    A cozy and comfortable room with a queen-size bed, modern decor, and all the essential amenities 
+                    to make your stay enjoyable.
+                </p>
+                <p class="room-price">Rs.3000per night</p>
+                <a href="payment.html" class="book-now">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Suite -->
+        <div class="room-card">
+            <img src='https://i.postimg.cc/gJ0YndRD/44.jpg' alt="Suite" class="room-image">
+            <div class="room-details">
+                <h1 class="room-title">Suite</h1>
+                <p class="room-description">
+                    Experience ultimate luxury in our spacious suite featuring a separate living area, 
+                    premium furnishings, and breathtaking views.
+                </p>
+                <p class="room-price">Rs.4500per night</p>
+                <a href="payment.html" class="book-now">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Family Room -->
+        <div class="room-card">
+            <img src='https://i.postimg.cc/Ls8XZzFL/74.jpg'alt="Family Room" class="room-image">
+            <div class="room-details">
+                <h1 class="room-title">Family Room</h1>
+                <p class="room-description">
+                    Perfect for families, this room offers two queen-size beds, a spacious layout, 
+                    and child-friendly amenities.
+                </p>
+                <p class="room-price">Rs.6000 per night</p>
+                <a href="payment.html" class="book-now">Book Now</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

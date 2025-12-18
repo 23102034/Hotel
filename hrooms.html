@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Tour</title>
+  <style>
+    /* Combined CSS */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 1em 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 1em;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 2em;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 1em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1em;
+      margin-top: 1em;
+    }
+
+    .card {
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      text-align: left;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 1.5em;
+      margin: 0.5em;
+    }
+
+    .card p {
+      padding: 0 0.5em 1em;
+      font-size: 1em;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #333;
+      color: #fff;
+      padding: 1em 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="rooms">
+      <h2>Our Rooms</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://i.ibb.co/tYvMrPm/88.jpg"alt="Luxury Room">
+          <h3>Luxury Room</h3>
+          <p>Spacious room with modern amenities and a king-size bed.</p>
+        </div>
+        <div class="card">
+          <img src="room2.jpg" alt="Deluxe Room">
+          <h3>Deluxe Room</h3>
+          <p>Elegant room with stunning views and a comfortable setting.</p>
+        </div>
+        <div class="card">
+          <img src="room3.jpg" alt="Suite">
+          <h3>Suite</h3>
+          <p>Experience the ultimate luxury with our premium suites.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="facilities">
+      <h2>Facilities</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="pool.jpg" alt="Swimming Pool">
+          <h3>Swimming Pool</h3>
+          <p>Relax by the pool with stunning views and refreshments.</p>
+        </div>
+        <div class="card">
+          <img src="dining.jpg" alt="Fine Dining">
+          <h3>Fine Dining</h3>
+          <p>Enjoy world-class cuisine at our gourmet restaurant.</p>
+        </div>
+        <div class="card">
+          <img src="spa.jpg" alt="Spa">
+          <h3>Spa</h3>
+          <p>Rejuvenate with our exclusive spa and wellness services.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Hotel Management. All rights reserved.</p>
+  </footer>
+</body>
+</html>

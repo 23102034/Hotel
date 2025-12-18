@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now and Payment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .room-info {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .room-info h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .room-info p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .price {
+            font-size: 20px;
+            color: #27ae60;
+            margin: 20px 0;
+        }
+
+        .book-now-btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            font-size: 18px;
+            color: #fff;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .book-now-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .payment-method {
+            margin-top: 30px;
+        }
+
+        .payment-method h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .payment-options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .payment-options label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .payment-options input[type="radio"] {
+            accent-color: #007bff;
+        }
+
+        .confirm-payment {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            font-size: 18px;
+            color: #fff;
+            background-color: #27ae60;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+
+        .confirm-payment:hover {
+            background-color: #1e8449;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="room-info">
+            <h2>Deluxe Room</h2>
+            <p>Enjoy a luxurious stay with modern amenities and stunning views.</p>
+            <div class="price">Rs. 2000 per night</div>
+            <a href="#payment-section" class="book-now-btn">Book Now</a>
+        </div>
+
+        <div class="payment-method" id="payment-section">
+            <h3>Choose Payment Method</h3>
+            <div class="payment-options">
+                <label>
+                    <input type="radio" name="payment" value="credit-card" required>
+                    Credit Card
+                </label>
+                <label>
+                    <input type="radio" name="payment" value="debit-card" required>
+                    Debit Card
+                </label>
+                <label>
+                    <input type="radio" name="payment" value="upi" required>
+                    UPI
+                </label>
+                <label>
+                    <input type="radio" name="payment" value="net-banking" required>
+                    Net Banking
+                </label>
+            </div>
+            <a href="success.html" class="confirm-payment">Confirm Payment</a>
+        </div>
+    </div>
+</body>
+</html>
